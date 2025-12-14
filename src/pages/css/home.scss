@@ -1,0 +1,15 @@
+#home-page {
+    padding-bottom: 50px;
+    // background: rgb(142, 161, 224);
+    background-size: cover;
+    // background-position: center;
+    min-height: 100vh;
+    // width: 100v;
+    // width: 100%;
+    background-image: url('../../assets/backgrounds/SL-120722-54440-04.jpg');
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+}
